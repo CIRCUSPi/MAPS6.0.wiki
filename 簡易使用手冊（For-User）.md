@@ -6,16 +6,13 @@
    
    ![圖片](https://github.com/CIRCUSPi/MAPS6.0/assets/48882022/fabbba9f-7a17-43fc-b4c0-bb8e6ae85feb)
 3. 開啟瀏覽器在網址列輸入IP: 10.0.0.1，選擇目標 WiFi 並輸入密碼，按下確認鍵後等待 MAPS6 重新啟動。
-   
-   ![圖片](https://github.com/CIRCUSPi/MAPS6.0/assets/48882022/6f7e2570-1dc2-4fbf-9cc9-82ab6afc5fc5)
+
+   ![圖片](https://github.com/CIRCUSPi/MAPS6.0/assets/48882022/79f99a7b-c3b3-4542-9794-3f2962fe01d8)
 4. 檢查 MAPS OLED 右下角是否標示 "W" 字樣，表示 WiFi 已連線（若同時有使用 NBIOT 則會以 NBIOT 優先，NBIOT 標示 "N" 字樣）。
 
    ![圖片](https://github.com/CIRCUSPi/MAPS6.0/assets/48882022/83f71b68-b052-48ac-92be-8c8ed2f4b987)
 
 ## OLED 標示說明
-<html>
-<body>
-<!--StartFragment-->
 
 標示項目 | 說明 | 單位 | 備註
 -- | -- | -- | --
@@ -39,8 +36,22 @@ https://pm25.lass-net.org/grafana/d/airbox_dashboard2/airdata-coandvoc?orgId=2&v
 ![Dashboard](https://github.com/CIRCUSPi/MAPS6.0/blob/master/images/lass_1.png)
 
 ## 本地 Log 資料
-- 資料存放在SD卡內。
+- 資料以 CSV 格式存放在SD卡內。
 - 資料儲存頻率：每分鐘一筆。
+![圖片](https://github.com/CIRCUSPi/MAPS6.0/assets/48882022/06109e66-e6ec-4e50-bab9-59fb5b3b4bcb)
 
-## GPS
-- GPS訊號需要再室外或窗邊才可順利收到
+Log 項目 | 說明
+-- | --
+Device ID | 裝置 ID
+Date | 日期
+Time | 時間
+Temperature | 溫度
+Humidity | 濕度
+PM2.5_AE | PM2.5
+PM1.0_AE | PM1
+PM10.0_AE | PM10
+Illuminance | 照度
+CO2 | 二氧化碳
+TVOC | 揮發性有機物
+longitude | GPS 經度
+latitude | GPS 緯度
